@@ -1,0 +1,594 @@
+:root {
+    --main-color: rgb(52, 52, 52);
+    --bg-color: rgb(247,247,247);
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(../fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: "Open Sans";
+    src: url(../fonts/Open_Sans/OpenSans-VariableFont_wdth\,wght.ttf);
+}
+.montserrat{
+    font-family: "Montserrat"   
+}
+.open-sans {
+    font-family: "Open Sans";
+}
+.fs-14 {
+    font-size: .875rem;
+}
+.fs-12 {
+    font-size: .75rem;
+}
+.fs-25 {
+    font-size: 1.5625rem;
+}
+.line-20 {
+    line-height: 1.25rem;
+}
+.bg-color{
+    background-color: var(--bg-color);
+}
+.bg-card {
+    background-color: rgb(91,91,91);
+}
+.fw-500 {
+    font-weight: 500;
+}
+.main-color {
+    color: var(--main-color);
+}
+.w-10 {
+    width: 5.625rem;
+}
+.w-75 {
+    width: 75%;
+}
+.ws-2 {
+    word-spacing: .125rem;
+}
+.ls-1 {
+    letter-spacing: .125rem;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+body{
+    position: relative;
+}
+.logo{
+    color: rgb(28, 28, 28);
+    font-weight: 800;
+    font-size: 1.25rem;
+    line-height: 3.75rem;
+    letter-spacing: .125rem;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: .3125rem;
+  left: .3125rem;
+  width: 0;
+  height: .125rem;
+  background-color: #000;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link.active::after {
+  width: 80%;
+}
+
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../images/bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header h1 {
+    font-weight: 800;
+    font-size: 3.125rem;
+    line-height: 3.4375rem;
+}
+header p {
+    font-weight: 200;
+    font-size: 3.75rem;
+    line-height: 4.5rem;
+} 
+
+header p::after {
+    content: "|";
+    font-size: 3.75rem;
+    font-weight: 400;
+    line-height: 4.5rem;
+    animation: typing 5s infinite linear ;
+    -webkit-animation: typing 5s infinite linear ;
+}
+@keyframes typing {
+    0% {content: "|";}
+    1% {content: "La|";}
+    2% {content: "Lar|";}
+    3% {content: "Larr|";}
+    4% {content: "Larry|";}
+    5% {content: "Larry |";}
+    6% {content: "Larry D|";}
+    7% {content: "Larry Da|";}
+    8% {content: "Larry Dan|";}
+    9% {content: "Larry Dani|";}
+    10% {content: "Larry Danie|";}
+    11% {content: "Larry Daniel|";}
+    12% {content: "Larry Daniels|";}
+    13% {content: "Larry Daniels|";}
+    14% {content: "Larry Daniels|";}
+    15% {content: "Larry Daniels|";}
+    16% {content: "Larry Daniels|";}
+    17% {content: "Larry Daniels|";}
+    18% {content: "Larry Daniels|";}
+    19% {content: "Larry Daniels|";}
+    20% {content: "Larry Daniels|";}
+    21% {content: "Larry Daniels|";}
+    22% {content: "Larry Daniels|";}
+    23% {content: "Larry Daniels|";}
+    24% {content: "Larry Daniels|";}
+    25% {content: "Larry Daniel|";}
+    26% {content: "Larry Danie|";}
+    27% {content: "Larry Dani|";}
+    28% {content: "Larry Dan|";}
+    29% {content: "Larry Da|";}
+    30% {content: "Larry D|";}
+    31% {content: "Larry |";}
+    32% {content: "Larry|";}
+    33% {content: "Larr|";}
+    34% {content: "Lar|";}
+    35% {content: "La|";}
+    36% {content: "L|";}
+    37% {content: "|";}
+    38% {content: "|";}
+    39% {content: "D|";}
+    40% {content: "De|";}
+    41% {content: "Dev|";}
+    42% {content: "Deve|";}
+    43% {content: "Devel|";}
+    44% {content: "Develo|";}
+    45% {content: "Develop|";}
+    46% {content: "Develope|";}
+    47% {content: "Developer|";}
+    48% {content: "Developer|";}
+    49% {content: "Developer|";}
+    50% {content: "Developer|";}
+    51% {content: "Developer|";}
+    52% {content: "Developer|";}
+    53% {content: "Developer|";}
+    54% {content: "Developer|";}
+    55% {content: "Developer|";}
+    56% {content: "Developer|";}
+    57% {content: "Developer|";}
+    58% {content: "Developer|";}
+    59% {content: "Developer|";}
+    60% {content: "Develope|";}
+    61% {content: "Develop|";}
+    62% {content: "Develo|";}
+    63% {content: "Devel|";}
+    64% {content: "Deve|";}
+    66% {content: "Dev|";}
+    67% {content: "De|";}
+    68% {content: "D|";}
+    69% {content: "|";}
+    70% {content: "|";}
+    71% {content: "D|";}
+    72% {content: "De|";}
+    73% {content: "Des|";}
+    74% {content: "Desi|";}
+    75% {content: "Desig|";}
+    76% {content: "Design|";}
+    77% {content: "Designe|";}
+    78% {content: "Designer|";}
+    79% {content: "Designer|";}
+    80% {content: "Designer|";}
+    81% {content: "Designer|";}
+    82% {content: "Designer|";}
+    83% {content: "Designer|";}
+    84% {content: "Designer|";}
+    85% {content: "Designer|";}
+    86% {content: "Designer|";}
+    87% {content: "Designer|";}
+    88% {content: "Designer|";}
+    89% {content: "Designer|";}
+    90% {content: "Designer|";}
+    91% {content: "Designe|";}
+    92% {content: "Design|";}
+    93% {content: "Desig|";}
+    94% {content: "Desi|";}
+    95% {content: "Des|";}
+    96% {content: "De|";}
+    97% {content: "D|";}
+    98% {content: "|";}
+    99% {content: "|";}
+    100% {content: "|";}
+
+}
+
+
+header i {
+    font-size: .875rem;
+    line-height: .875rem;
+}
+header li {
+    background-color: rgba(1, 7, 11, 0.467);
+}
+
+
+
+
+
+
+.about picture::after {
+    content: "";
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    left: -1.875rem;
+    bottom: -1.875rem;
+    background-image: url("../images/dots.png");
+    background-repeat: repeat;
+    z-index: -1;
+}
+.about .about-content h3 {
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: var(--main-color);
+    line-height: 2.0625rem;
+}
+.about .about-content span:first-of-type {
+    line-height: 1.25rem;
+    letter-spacing: .125rem;
+}
+.about .about-content p {
+    color: rgb(116, 129, 130);
+    font-size: 1.0625rem;
+    line-height: 1.5625rem;
+    width: 90%;
+}
+.about .about-content p span:last-of-type {
+    font-size: 1.0625rem;
+    line-height: 1.5625rem;
+    letter-spacing: 0;
+}
+.about .about-content .btn button:first-of-type {
+    background-color: rgb(28, 28, 28);
+    line-height: 1.25rem;
+    color: white;
+    padding-inline: 2.5rem;
+    padding-block: .6875rem;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+.about .about-content .btn button:first-of-type:hover {
+    background-color: white;
+    color: var(--main-color);
+    border: .0625rem solid rgb(28, 28, 28);
+}
+.about .about-content .btn button:last-of-type {
+    background-color: white;
+    line-height: 1.25rem;
+    color: rgb(28, 28, 28);
+    padding-inline: 2.5rem;
+    padding-block: .6875rem;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+.about .about-content .btn button:last-of-type:hover {
+    background-color: rgb(28, 28, 28);
+    color: white;
+    border: .0625rem solid rgb(28, 28, 28);
+}
+
+.skill-bar {
+  background: rgb(247,247,247);
+  height: 1.875rem;
+  box-shadow: inset 0 .125rem .625rem rgba(0,0,0,0.3);
+}
+
+.skill-progress {
+  background: rgb(28, 28, 28);
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: .875rem;
+}
+
+.title {
+    font-weight: 900;
+    color: var(--main-color);
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+    z-index: 2;
+    width: fit-content;
+}
+.title::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2.5rem;
+    background-image: url("../images/dots1.png");
+    background-repeat: repeat;
+    bottom: 2.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.services .item {
+    box-shadow: 0 .625rem 1.875rem -0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.services article h4{
+    font-size: 1.125rem;
+    line-height: 1.25rem;
+}
+.services article p {
+    line-height: 1.375rem;
+    word-spacing: .125rem;
+    width: 80%;
+}
+.services .item i {
+    transition: all 0.3s ease-in;
+    -webkit-transition: all 0.3s ease-in;
+    -moz-transition: all 0.3s ease-in;
+    -ms-transition: all 0.3s ease-in;
+    -o-transition: all 0.3s ease-in;
+}
+.services .item:hover i{
+    color: white;
+    background-color: rgb(28, 28, 28);
+}
+
+
+.carousel-indicators {
+    bottom: -4.375rem;
+}
+.carousel-indicators [data-bs-target] {
+    width: .75rem;
+    height: .75rem;
+    background-color: rgb(214,214,214);
+}
+.carousel-indicators [data-bs-target].active {
+    background-color: #869791;
+}
+
+
+.clients-rate span{
+    font-weight: 900;
+}
+
+.portfolio .layer {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+    transition: 0.3s all ease-out;
+    -webkit-transition: 0.3s all ease-out;
+    -moz-transition: 0.3s all ease-out;
+    -ms-transition: 0.3s all ease-out;
+    -o-transition: 0.3s all ease-out;
+
+}
+.portfolio .inner:hover .layer {
+    transform: scale(0.97);
+    opacity: 1;
+}
+
+
+.portfolio .inner .layer-con {
+    opacity: 0;
+    transition: 0.3s all ease-out;
+    -webkit-transition: 0.3s all ease-out;
+    -moz-transition: 0.3s all ease-out;
+    -ms-transition: 0.3s all ease-out;
+    -o-transition: 0.3s all ease-out;
+}
+.portfolio .inner:hover .layer-con {
+    opacity: 1;
+}
+.portfolio .inner .layer-con i {
+    transition: 0.3s all ease-in-out;
+    -webkit-transition: 0.3s all ease-in-out;
+    -moz-transition: 0.3s all ease-in-out;
+    -ms-transition: 0.3s all ease-in-out;
+    -o-transition: 0.3s all ease-in-out;
+}
+.portfolio .inner .layer-con i {
+    color: #fff;
+    background-color: #000;
+}
+.portfolio .inner .layer-con i:hover {
+    color: #000;
+    background-color: #fff;
+}
+
+
+.nav-tabs {
+    border-bottom: unset;
+}
+
+.nav-tabs .nav-link {
+    font-family: "Open Sans";
+    font-weight: 700;
+    color: rgb(34, 34, 34);
+    font-size: 1.125rem;
+    line-height: 1.4375rem;
+    position: relative;
+    border: 0;
+}
+
+.nav-tabs .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -0.3125rem;
+    left: -10%;
+    background-color: rgb(34, 34, 34);
+    height: .125rem;
+    width: 0;
+    transform: translate(50%, 50%);
+    -webkit-transform: translate(50%, 50%);
+    -moz-transform: translate(50%, 50%);
+    -ms-transform: translate(50%, 50%);
+    -o-transform: translate(50%, 50%);
+    transition: width 0.3s ease-in-out;
+    -webkit-transition: width 0.3s ease-in-out;
+    -moz-transition: width 0.3s ease-in-out;
+    -ms-transition: width 0.3s ease-in-out;
+    -o-transition: width 0.3s ease-in-out;
+}
+
+.nav-tabs .nav-item.show .nav-link::after,
+.nav-tabs .nav-link.active::after {
+    width: 60%;
+}
+
+
+.team figure .layer {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.92);
+    position: absolute;
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.97);
+    transform-origin: center;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    -webkit-transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    -moz-transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    -ms-transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    -o-transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    -webkit-transform: rotateY(180deg) scale(0.97);
+}
+.team figure:hover .layer {
+    opacity: 1;
+    transform: scale(0.97);
+    -webkit-transform: scale(0.97);
+    -moz-transform: scale(0.97);
+    -ms-transform: scale(0.97);
+    -o-transform: scale(0.97);
+}
+
+.team figure:hover .layer-icons i {
+    opacity: 1;
+} 
+
+.team .inner img {
+    transition: transform 0.3s ease-in-out;
+    -webkit-transition: transform 0.3s ease-in-out;
+    -moz-transition: transform 0.3s ease-in-out;
+    -ms-transition: transform 0.3s ease-in-out;
+    -o-transition: transform 0.3s ease-in-out;
+}
+.team .inner:hover img{
+    transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -moz-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    -o-transform: scale(1.2);
+}
+
+.team .layer-icons i {
+    color: #fff;
+    background-color: #000;
+    height: 2.5rem;
+    width: 2.5rem;
+    line-height: 2.5rem;
+    text-align: center;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.team .layer-icons i:hover {
+    color: #000;
+    background-color: #fff;
+}
+
+
+
+
+.contact i {
+    color: var(--main-color);
+    background-color: var(--bg-color);
+    height: 4.375rem;
+    width: 4.375rem;
+    line-height: 2.5rem;
+    text-align: center;
+    align-content: center;
+}
+.contact .item i{
+    transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.contact .item:hover i {
+    color: rgb(238, 238, 238);
+    background-color: var(--main-color);
+}
+.contact .container {
+    max-width: 62.5rem;
+}
+.contact input::placeholder, .contact textarea::placeholder {
+    font-family: "Open Sans";
+    color: var(--main-color);
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
+.contact input:focus, .contact textarea:focus {
+    outline: none;
+    border: none;
+}
+.contact textarea {
+    width: 100%;
+    height: 10.625rem;
+    resize: both;
+}
+.contact button {
+    background-color: rgb(28, 28, 28);
+    line-height: 1.1875rem;
+    color: white;
+    padding-inline: 3.125rem;
+    padding-block: .75rem;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+.contact button:hover {
+    background-color: white;
+    color: var(--main-color);
+    border: .0625rem solid rgb(28, 28, 28);
+}
+
+footer {
+    background-color: rgb(28,28,28);
+}
+footer p {
+color: rgb(116, 129, 130);
+}
